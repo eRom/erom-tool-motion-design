@@ -73,4 +73,4 @@ Vérifier avec `npx hyperframes lint` puis à l'écoute du rendu, autour des ins
 
 ## Mettre l'index à jour
 
-L'index est une copie de `~/dev/EROM-HQ/lab/sonniss-drive/index.tsv`, produit par `bun build-index.ts` dans ce dossier (il ne lit que l'en-tête des WAV sur Drive). Si la banque grandit (GDC 2025…), régénérer là-bas puis recopier ici.
+L'index est une copie de `~/dev/erom-lab/sonniss-drive/index.tsv`, produit par `bun build-index.ts` dans ce dossier (il ne lit que l'en-tête des WAV sur Drive). Si la banque grandit (GDC 2025…), régénérer là-bas puis recopier ici.
